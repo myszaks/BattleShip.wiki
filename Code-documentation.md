@@ -43,5 +43,5 @@
 * `SeaBattleClick` method - generates shots for player and checks for hit or misses. Draws hit/miss markers on boards. Announces possible winner.
 * `ResetClick` method - `Reset` button control method.
 * `Reset` method - resets boards for next game. Clears boards of ships, resets boolean values of ships.
-* `Window_MouseLeftButtonDown` method - eneables window to be dragged with left mouse button hold.
+* `Window_MouseLeftButtonDown` method - enables window to be dragged with left mouse button hold.
 * `QuitClick` method - exits the application.
