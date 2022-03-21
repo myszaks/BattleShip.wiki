@@ -23,3 +23,25 @@
 `Direction` enum members
 * `Horizontal` - enum value for horizontal orientati on.
 * `Vertical` - enum value for vertical orientation.
+
+# Placement.cs
+`Placement` class members
+* `random` - random value used to generate X and Y coordinates, as well as a direction of the ship on board.
+* `Placements(List<Board> boards)` method - generates random coordinates and direction for every ship on `List<Board> boards`.
+
+# MainWindow.cs
+* `MainWindow` class members
+* `ShipPlacement` - instance of Placement class.
+* `winner` - string with winners name.
+* `playerHasHitOpponent` - boolean value if player hit opponents ship and can shoot again.
+* `placementDone` - boolean value if ships have been placed on board.
+* `battleInProgress` - boolean value if battle is currently in progress.
+* `timer` - timer to shoot each shot every given time.
+* `Boards` - list of board with both boards.
+* `players` - list of integer arrays holding previous shots for each player.
+* `DrawClick` method - draws ships on both boards as colored circles.
+* `SeaBattleClick` method - generates shots for player and checks for hit or misses. Draws hit/miss markers on boards. Announces possible winner.
+* `ResetClick` method - `Reset` button control method.
+* `Reset` method - resets boards for next game. Clears boards of ships, resets boolean values of ships.
+* `Window_MouseLeftButtonDown` method - eneables window to be dragged with left mouse button hold.
+* `QuitClick` method - exits the application.
